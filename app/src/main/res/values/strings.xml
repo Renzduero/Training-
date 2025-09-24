@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Training Arc</string>
+    <string-array name="genders">
+        <item>male</item>
+        <item>female</item>
+        <item>others</item>
+    </string-array>
+</resources>
+
